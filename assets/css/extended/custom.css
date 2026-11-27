@@ -1,0 +1,145 @@
+/*
+ * Site-specific refinements layered on top of the theme.
+ * One accent colour ("signal blue") for links and focus; everything else stays neutral.
+ */
+
+:root {
+    --accent: #1f4fd1;
+    --accent-soft: rgba(31, 79, 209, 0.12);
+}
+
+:root[data-theme="dark"] {
+    --accent: #93b1ff;
+    --accent-soft: rgba(147, 177, 255, 0.16);
+}
+
+/* ---------- Home intro ---------- */
+
+.home-info .entry-header h1 {
+    font-size: clamp(2.25rem, 1.6rem + 3vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+}
+
+.home-info .entry-content {
+    max-width: 62ch;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--secondary);
+}
+
+.home-info .entry-content p:first-child {
+    color: var(--primary);
+    font-size: 1.1875rem;
+    font-weight: 600;
+}
+
+.home-info .entry-content p + p {
+    margin-top: 0.6rem;
+}
+
+.home-info .social-icons {
+    margin-top: 1.25rem;
+}
+
+/* ---------- Header ---------- */
+
+.logo a {
+    gap: 0.5rem;
+    letter-spacing: -0.01em;
+}
+
+.logo a img {
+    border-radius: 6px;
+}
+
+#menu a {
+    font-size: 15px;
+}
+
+/* ---------- Post list ---------- */
+
+.post-entry:hover,
+.post-entry:focus-within {
+    border-color: var(--accent);
+}
+
+.post-entry .entry-header h2 {
+    letter-spacing: -0.01em;
+}
+
+/* ---------- Article content ---------- */
+
+.post-content a,
+.toc a:hover,
+.terms-description a {
+    color: var(--accent);
+}
+
+.post-content a {
+    box-shadow: none;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.post-content a:hover {
+    text-decoration-thickness: 2px;
+}
+
+.post-content img {
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    height: auto;
+}
+
+.post-content blockquote {
+    border-inline-start-color: var(--accent);
+}
+
+.post-content table {
+    display: block;
+    overflow-x: auto;
+}
+
+/* ---------- Accessibility ---------- */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+::selection {
+    background: var(--accent-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .post-entry:hover,
+    .post-entry:focus-within {
+        transform: none;
+    }
+}
+
+/* Keep all menu items visible on narrow phones (360px). */
+@media (max-width: 420px) {
+    #menu li + li {
+        margin-inline-start: 14px;
+    }
+
+    #menu a {
+        font-size: 14px;
+    }
+}

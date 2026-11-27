@@ -1,49 +1,25 @@
 ---
-title: "Stay Ahead of Issues: How to Connect Grafana Alerts with Slack and Jira Using n8n"
+title: "Routing Grafana Alerts to Slack and Jira with n8n"
 date: 2024-08-29T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["cybersecurity", "Grafana", "Slack", "Jira", "n8n", "SOAR"]
-tags: ["cybersecurity", "Grafana", "Slack", "Jira", "n8n", "SOAR"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
+description: "Configure Grafana-managed alert rules, contact points, and notification policies, then use an n8n workflow to post alerts to Slack and open Jira tickets."
+summary: "Configure Grafana-managed alert rules, contact points, and notification policies, then use an n8n workflow to post alerts to Slack and open Jira tickets."
+categories: ["Security"]
+tags: ["cybersecurity", "grafana", "slack", "jira", "n8n", "soar"]
+showToc: true
+TocOpen: false
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/n8n-50.jpg"
+  alt: "Slack thread created by the alert workflow"
 ---
 
-So, you’re ready to up your game and make sure you never miss a critical update? Great choice! Setting up Grafana alerts and integrating them with Slack and Jira through n8n is a powerful way to keep your team on the ball. Let’s dive in and get those workflows automated!
+This guide sets up Grafana-managed alerts and uses an n8n workflow to send each alert to Slack and open a matching Jira ticket, so critical events reach the team and get tracked automatically.
 
 ---
 
 ## Setting Up Grafana Alerts
 
-First up, let’s get your Grafana alerts configured so you’re always in the know. Here’s the lowdown on how to get your alerts up and running:
+Start by configuring the Grafana alert rules:
 
 1. Pick Your Data Source
 
@@ -91,15 +67,15 @@ Grafana-managed alerts are super flexible and let you pull data from any of our 
 
 1. Click on **Alerts & IRM** -> **Alert rules** -> **+ New alert rule.**
 
-    ![Screenshoot](/images/n8n-1.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-1.jpg)
 
-    ![Screenshoot](/images/n8n-2.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-2.jpg)
 
 2. Enter a name for your alert rule.
 
     This name helps you identify it in your list and shows up as the `alertname` label for all alerts created from this rule.
 
-    ![Screenshoot](/images/n8n-3.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-3.jpg)
 
 #### Step 2: Define Query and Condition
 
@@ -107,13 +83,13 @@ Set up a query to fetch the data you want and define a condition that must be me
 
 1. Pick a data source.
 
-    ![Screenshoot](/images/n8n-4.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-4.jpg)
 
 2. Choose a time range from the **Options** dropdown.
 
     >**Note:** Grafana Alerting supports fixed relative time ranges like `now-24hr: now`, but not absolute time ranges (e.g., `2021-12-02 00:00:00 to 2021-12-05 23:59:59`) or semi-relative time ranges (e.g., `now/d to: now`).
 
-    ![Screenshoot](/images/n8n-5.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-5.jpg)
 
 3. Add a query.
 
@@ -121,13 +97,13 @@ Set up a query to fetch the data you want and define a condition that must be me
 
     All alert rules are managed by Grafana by default. If you prefer data source-managed alert rules, click **Switch to data source-managed alert rule.**
 
-    ![Screenshoot](/images/n8n-6.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-6.jpg)
 
 4. Add one or more expressions.
 
     a.  Choose either **Classic condition** for a single alert rule or select **Math,** **Reduce,** and **Resample** options for separate alerts per series.
 
-    ![Screenshoot](/images/n8n-7.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-7.jpg)
 
     b. Click **Preview** to check if the expression is working.
 
@@ -135,11 +111,11 @@ Set up a query to fetch the data you want and define a condition that must be me
 
     You can only add one recovery threshold in a query, and it must be the alert condition.
 
-    ![Screenshoot](/images/n8n-8.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-8.jpg)
 
 6. Click **Set as alert condition** on the query or expression you want to use as your alert condition.
 
-    ![Screenshoot](/images/n8n-9.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-9.jpg)
 
 #### Step 3: Set Alert Evaluation Behavior
 
@@ -147,9 +123,9 @@ Determine how often the alert rule should be evaluated and how quickly it should
 
 1. Choose a folder or click **+ New folder.**
 
-    ![Screenshoot](/images/n8n-10.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-10.jpg)
 
-    ![Screenshoot](/images/n8n-11.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-11.jpg)
 
 2. Select an evaluation group or click **+ New evaluation group.**
 
@@ -157,9 +133,9 @@ Determine how often the alert rule should be evaluated and how quickly it should
 
     All rules within the same group are evaluated together over the same time interval.
 
-    ![Screenshoot](/images/n8n-12.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-12.jpg)
 
-    ![Screenshoot](/images/n8n-13.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-13.jpg)
 
 3. Set a pending period.
 
@@ -167,17 +143,17 @@ Determine how often the alert rule should be evaluated and how quickly it should
 
     Once the condition is met, the alert goes into the **Pending** state. If it stays active for the entire pending period, it changes to the **Firing** state; otherwise, it goes back to the **Normal** state.
 
-    ![Screenshoot](/images/n8n-14.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-14.jpg)
 
 4. Turn on pause alert notifications if needed.
 
     >**Note:** You can pause alert rule evaluation to avoid noisy alerts while you’re tuning them. Pausing stops evaluation and doesn’t create alert instances. This is different from mute timings, which stop notifications but still allow evaluation and creation of alert instances.
 
-    ![Screenshoot](/images/n8n-15.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-15.jpg)
 
 5. In **Configure no data and error handling**, set how you want the alert to behave when there’s no data.
 
-    ![Screenshoot](/images/n8n-16.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-16.jpg)
 
 #### Step 4: Configure Labels and Notifications
 
@@ -187,11 +163,11 @@ Add labels to organize your alert rules and set up notification policies for you
 
     You can select existing key-value pairs from a dropdown or enter new ones.
 
-    ![Screenshoot](/images/n8n-17.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-17.jpg)
 
 2. Choose how notifications are sent when an alert fires by either selecting a **contact point** or using a **notification policy.**
 
-    ![Screenshoot](/images/n8n-18.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-18.jpg)
 
 **Select contact point**
 
@@ -222,7 +198,7 @@ Add annotations to provide extra context in your alert notification messages.
 
 Annotations add metadata to give more information about the alert. For instance, a **Summary** annotation can explain which value caused the alert or which server it happened on.
 
-![Screenshoot](/images/n8n-19.jpg)
+![Grafana and n8n configuration step](/images/n8n-19.jpg)
 
 1. Optional: Add a summary.
 A brief explanation of what happened and why.
@@ -248,33 +224,33 @@ Here’s how to add a contact point:
 
 1. In the left-side menu, click on **Alerts & IRM** and then **Alerting.** Click on **Contact Points.**
 
-    ![Screenshoot](/images/n8n-20.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-20.jpg)
 
 2. From the **Choose Alertmanager** dropdown, pick an Alertmanager. **Grafana Alertmanager** is the default option.
 
-    ![Screenshoot](/images/n8n-21.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-21.jpg)
 
 3. On the **Contact Points** tab, click **+ Add Contact Point.**
 
-    ![Screenshoot](/images/n8n-22.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-22.jpg)
 
 4. Enter a name for your contact point.
 
-    ![Screenshoot](/images/n8n-23.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-23.jpg)
 
 5. From **Integration**, select the type and fill in the required fields. For example, if you choose email, enter the email addresses. Or if you choose Slack, enter the Slack channel and the users you want to contact.
 
-    ![Screenshoot](/images/n8n-24.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-24.jpg)
 
 6. Some integrations, like email or Webhook, have optional settings. In **Optional Settings**, you can add extra settings for the integration.
 
-    ![Screenshoot](/images/n8n-25.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-25.jpg)
 
-    ![Screenshoot](/images/n8n-26.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-26.jpg)
 
 7. In Notification Settings, you can choose to **Disable Resolved Message** if you don’t want to be notified when an alert is resolved.
 
-    ![Screenshoot](/images/n8n-27.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-27.jpg)
 
 8. If you want to add another contact point integration, click **Add Contact Point Integration** and repeat steps 6 through 8.
 9. Save your changes.
@@ -287,9 +263,9 @@ Here’s how to test a contact point:
 2. Click on **Contact Points** to see your list of contact points.
 3. Find the contact point you want to test, then click **Edit.** You can also create a new contact point if needed.
 4. Click **Test** to open the testing dialog box.
-    ![Screenshoot](/images/n8n-28.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-28.jpg)
 5. Choose whether to send a predefined test notification or go custom by adding your own annotations and labels.
-    ![Screenshoot](/images/n8n-29.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-29.jpg)
 6. Click **Send Test Notification** to trigger the alert.
 
 ---
@@ -304,19 +280,19 @@ You can create a nested policy under the default one or under any existing neste
 
 1. Go to the left-side menu and click **Alerts & IRM**, then **Alerting.** Click **Notification policies.**
 
-    ![Screenshoot](/images/n8n-30.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-30.jpg)
 
 2. Click **+New nested policy** from the default policy.
 
-    ![Screenshoot](/images/n8n-31.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-31.jpg)
 
 3. In the **Matching labels** section, add one or more rules to match alert labels.
 
-    ![Screenshoot](/images/n8n-32.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-32.jpg)
 
 4. From the **Contact point** dropdown, choose the contact point to send notifications to if an alert matches this specific policy and not any nested policies.
 
-    ![Screenshoot](/images/n8n-33.jpg)
+    ![Grafana and n8n configuration step](/images/n8n-33.jpg)
 
 5. [Optional] If you want alerts to keep matching sibling policies after finding a match, enable **Continue matching subsequent sibling nodes.** This option can result in multiple notifications for the same alert.
 
@@ -328,7 +304,7 @@ You can create a nested policy under the default one or under any existing neste
 
 ---
 
-## Build Your n8n
+## Building the n8n Workflow
 
 Create custom workflows between Grafana, Slack, and Jira by picking triggers and actions. Each node comes with general settings, plus app-specific options you can tweak. You can also use the HTTP Request node to pull data from any app or service with a REST API. Ready to bring it all together? Here’s how you can set up a workflow:
 
@@ -345,61 +321,61 @@ First, make sure n8n is installed and running:
 
 Open n8n, go to the Workflows tab, and click **Add workflow** to start a new one.
 
-![Screenshoot](/images/n8n-34.jpg)
+![Grafana and n8n configuration step](/images/n8n-34.jpg)
 
 #### Step 3: Add the First Step
 
 Decide what will kick off your workflow: a schedule, a webhook call, another workflow, or manually. Sometimes Grafana, Slack, or Jira can be your starting point. Just click **Open nodes panel,** search for Grafana, Slack, or Jira, or choose a trigger. For this case, drag the webhook node onto the canvas—it'll serve as the contact point. Just like before, copy and paste the URL there.
 
-![Screenshoot](/images/n8n-35.jpg)
+![Grafana and n8n configuration step](/images/n8n-35.jpg)
 
-![Screenshoot](/images/n8n-36.jpg)
+![Grafana and n8n configuration step](/images/n8n-36.jpg)
 
-![Screenshoot](/images/n8n-37.jpg)
+![Grafana and n8n configuration step](/images/n8n-37.jpg)
 
-![Screenshoot](/images/n8n-38.jpg)
+![Grafana and n8n configuration step](/images/n8n-38.jpg)
 
 #### Step 4: Add the Slack Node
 
 Drag the Slack node onto the canvas. Choose what you want Slack to do before dragging.
 
-![Screenshoot](/images/n8n-39.jpg)
+![Grafana and n8n configuration step](/images/n8n-39.jpg)
 
-![Screenshoot](/images/n8n-40.jpg)
+![Grafana and n8n configuration step](/images/n8n-40.jpg)
 
 #### Step 5: Authenticate Slack
 
 Click on the Slack node, then select **Select credential** next to the **Credential to connect with** field. Follow the prompts to link n8n to your Slack account.
 
-![Screenshoot](/images/n8n-41.jpg)
+![Grafana and n8n configuration step](/images/n8n-41.jpg)
 
 #### Step 6: Add the Jira Node
 
 Drag the Jira node from the nodes panel to the workflow canvas. Choose the action you want Jira to perform before dragging, such as creating an issue or updating a task.
 
-![Screenshoot](/images/n8n-42.jpg)
+![Grafana and n8n configuration step](/images/n8n-42.jpg)
 
-![Screenshoot](/images/n8n-43.jpg)
+![Grafana and n8n configuration step](/images/n8n-43.jpg)
 
 #### Step 7: Authenticate Jira
 
 Click on the Jira node, then click the **Select credential** dropdown option next to the **Credential to connect with** field. Follow the instructions to connect n8n to your Jira account. Make sure you have the right permissions in Jira to perform the desired actions.
 
-![Screenshoot](/images/n8n-44.jpg)
+![Grafana and n8n configuration step](/images/n8n-44.jpg)
 
 #### Step 8: Configure Slack and Jira Nodes
 
 Click on each node to adjust settings. On the left, you’ll see the input data. In the middle, set up parameters like resources and operations. The output will appear on the right.
 
-![Screenshoot](/images/n8n-45.jpg)
+![Grafana and n8n configuration step](/images/n8n-45.jpg)
 
-![Screenshoot](/images/n8n-46.jpg)
+![Grafana and n8n configuration step](/images/n8n-46.jpg)
 
 #### Step 9: Connect Webhook, Slack, and Jira
 
 Link the nodes together in the order you need. For example, you can connect Grafana’s Webhook output to Slack, then link Slack’s output to Jira, or rearrange them to fit your workflow.
 
-![Screenshoot](/images/n8n-47.jpg)
+![Grafana and n8n configuration step](/images/n8n-47.jpg)
 
 #### Step 10: Customize Your Webhook, Slack, and Jira Integration
 
@@ -413,26 +389,24 @@ Use n8n’s core nodes to shape the data and extend your setup:
 - **Error Handling:** Stop And Error, Error Trigger
 - **Code:** Write custom JavaScript or Python code and run it within your workflow.
 
-![Screenshoot](/images/n8n-48.jpg)
+![Grafana and n8n configuration step](/images/n8n-48.jpg)
 
 #### Step 11: Save and Activate Workflow
 
 After configuring Webhook (Grafana), Slack, Jira, and any extra nodes, save your workflow and activate it. Once active, the workflow will automatically run whenever a trigger node gets input or meets a condition. New workflows start deactivated by default.
 
-![Screenshoot](/images/n8n-49.jpg)
+![Grafana and n8n configuration step](/images/n8n-49.jpg)
 
 #### Step 12: Test the Workflow
 
 Run the workflow to see if everything’s working between Webhook (Grafana), Slack, and Jira. Depending on your setup, data should move smoothly between them. If something goes wrong, you can debug by checking past runs to spot and fix mistakes.
 
-![Screenshoot](/images/n8n-50.jpg)
+![Grafana and n8n configuration step](/images/n8n-50.jpg)
 
-![Screenshoot](/images/n8n-51.jpg)
+![Grafana and n8n configuration step](/images/n8n-51.jpg)
 
 ---
 
-## Wrap-Up
+## Conclusion
 
-Setting up Grafana alerts and integrating with tools like Slack and Jira boosts your monitoring and incident management by automating notifications and streamlining responses to critical issues. With your alerts, contact points, and notification policies in place, your setup is ready to keep you informed and proactive. Experiment with conditions, refine alerts, and customize integrations to fit your needs. This powerful combo helps you stay on top of your data, tackle issues before they escalate, and keep everything running smoothly.
-
-Happy monitoring, and may your alerts always be insightful!
+Grafana now evaluates the alert rules, routes notifications through its contact points and policies, and hands them to n8n, which posts to Slack and opens a Jira ticket. Tune the conditions and thresholds over time to keep alerts actionable and noise low.

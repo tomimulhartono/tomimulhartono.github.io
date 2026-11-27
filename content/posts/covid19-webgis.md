@@ -1,94 +1,50 @@
 ---
-title: "Designing a COVID-19 WebGIS Application: Unforgettable Internship Experience"
+title: "COVID-19 WebGIS: Mapping Indonesia's Pandemic Data"
 date: 2020-08-05T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["development"]
-tags: ["webgis", "arcgis", "qgis", "javascript", "bootstrap 4"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
+description: "An internship project to build a WebGIS that maps COVID-19 cases, recoveries, and deaths across Indonesia, using Bootstrap 4, ArcMap, and QGIS."
+summary: "An internship project to build a WebGIS that maps COVID-19 cases, recoveries, and deaths across Indonesia, using Bootstrap 4, ArcMap, and QGIS."
+categories: ["Projects"]
+tags: ["webgis", "arcgis", "qgis", "javascript", "bootstrap 4"]
+showToc: true
+TocOpen: false
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/webgis.jpg"
+  alt: "COVID-19 WebGIS map view"
 ---
 
-![COVID-19 WebGIS](/images/webgis.jpg)
+![COVID-19 WebGIS map view](/images/webgis.jpg)
 
-In 2020, I had the chance to contribute to an impactful project: building the **COVID-19 WebGIS** application. The goal was simple but important—creating a web platform that helps people understand the pandemic situation in Indonesia through maps, charts, and data analysis.
+During my 2020 internship I worked on the **COVID-19 WebGIS**, a web application that helps people understand the pandemic in Indonesia through maps, charts, and data analysis.
 
----
 
-## What’s COVID-19 WebGIS?
+## What it does
 
-It's a web-based application that provides a visual representation of COVID-19 data in Indonesia. Users can view real-time stats, including case numbers, recoveries, and deaths, all displayed on interactive maps and easy-to-read charts.
-
----
-
-## Tech Stack and Challenges
-
-We used some powerful tools to bring the project to life:
-
-- **Bootstrap 4** for responsive design, making the app mobile-friendly.
-- **ArcMap** for analyzing spatial data.
-- **QGIS,** an open-source tool, for visualizing the data on maps.
-
-The biggest challenge? Jumping into a project with limited knowledge and getting up to speed quickly. We had to dive into the existing code and figure out the whole workflow, but through teamwork and persistence, we got it done!
-
----
-
-## Features That Matter
+The application visualizes COVID-19 data for Indonesia. Users can see case numbers, recoveries, and deaths on interactive maps and in charts.
 
 | Feature | Description |
 | --- | --- |
-| COVID-19 Spread Map | Shows the number of cases, recoveries, and deaths across different regions in Indonesia. |
-| Data Analysis | Provides in-depth details on how COVID-19 is impacting the country. |
-| Data Visualization | Easy-to-understand graphs and tables to help users make sense of the data. |
+| Spread map | Cases, recoveries, and deaths by region across Indonesia. |
+| Data analysis | Detailed figures on how COVID-19 affects each area. |
+| Data visualization | Graphs and tables that make the numbers easy to read. |
 
----
 
-## More Than Just a Project
+## Stack
 
-This wasn’t just another internship project—it had a real-world impact. The application helped people stay informed about the pandemic, allowing them to make better decisions for their health and safety.
+- **Bootstrap 4** for a responsive, mobile-friendly interface.
+- **ArcMap** for spatial data analysis.
+- **QGIS** for preparing and visualizing map layers.
 
----
 
-## What I Learned
+## Challenges
 
-The experience was packed with learning opportunities, including:
+I joined with limited GIS experience, so I had to learn the existing code and the spatial-data workflow quickly. Close collaboration with the team made it possible to deliver on schedule.
 
-- Gaining skills in web development and GIS.
-- Collaborating with a team to meet tight deadlines.
-- Knowing that my work helped the community during such a challenging time.
 
----
+## What I learned
 
-## Final Thoughts
+- Practical skills in web development and GIS.
+- Working to tight deadlines as part of a team.
+- Building something the public used to stay informed during a difficult period.
 
-The COVID-19 WebGIS project showed how technology can make a difference in tough times. Even though the internship was short, it was an unforgettable and rewarding experience, and I’m proud to have contributed to something that had a positive impact on people’s lives.
-
-Have you ever been involved in a project like this? Feel free to check out the project [here](https://gitlab.com/tomimulhartono/covid19-webgis8)
+The source code is on [GitLab](https://gitlab.com/tomimulhartono/covid19-webgis8).

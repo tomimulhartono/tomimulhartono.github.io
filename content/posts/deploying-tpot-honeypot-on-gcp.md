@@ -1,43 +1,19 @@
 ---
-title: "Watch Cyber Attacks Unfold: Set Up T-Pot Honeypot on Google Cloud Platform"
+title: "Deploying a T-Pot Honeypot on Google Cloud Platform"
 date: 2024-11-17T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["cybersecurity", "T-Pot", "Honeypot", "Google Cloud Platform"]
-tags: ["cybersecurity", "T-Pot", "Honeypot", "Google Cloud Platform"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
+description: "How to run the T-Pot multi-honeypot platform on a Google Cloud VM: sizing the instance, opening firewall rules, installing T-Pot, and reading the attack data."
+summary: "How to run the T-Pot multi-honeypot platform on a Google Cloud VM: sizing the instance, opening firewall rules, installing T-Pot, and reading the attack data."
+categories: ["Security"]
+tags: ["cybersecurity", "t-pot", "honeypot", "google cloud platform"]
+showToc: true
+TocOpen: false
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/tpot-17.png"
+  alt: "T-Pot attack dashboard"
 ---
 
-If you're looking to explore security and dive into honeypot analysis, **T-Pot** is a fantastic tool that consolidates multiple honeypots into one robust platform. Today, I’ll guide you step-by-step through deploying T-Pot on Google Cloud Platform (GCP). By the end, you’ll have a fully operational T-Pot honeypot ready to capture and visualize attack data.
+**T-Pot** combines more than twenty honeypots into one platform and visualizes what they capture. This guide deploys it on Google Cloud Platform (GCP), from creating the VM to exploring the attack data.
 
 ---
 
@@ -49,7 +25,7 @@ T-Pot, developed by T-Mobile, is an all-in-one honeypot platform supporting over
 
 ---
 
-## Let’s Get Started!
+## Step-by-step guide
 
 ### Step 1: Launch a GCP VM
 1. **Go to GCP Console:** Navigate to the **[GCP Console.](https://console.cloud.google.com/)**
@@ -57,14 +33,14 @@ T-Pot, developed by T-Mobile, is an all-in-one honeypot platform supporting over
     - Go to **Compute Engine** > **VM Instances** and click **Create Instance.**
     - Set the instance name to `tpot-honeypot`.
     - **Choose a Region & Zone:** Pick a region and zone close to your location or preference.
-    ![T-Pot Honeypot](/images/tpot-1.jpg)
+    ![T-Pot setup step](/images/tpot-1.jpg)
     - **Machine Type:** Select `e2-standard-4` (4 vCPUs, 16 GB RAM).
-    ![T-Pot Honeypot](/images/tpot-2.jpg)
+    ![T-Pot setup step](/images/tpot-2.jpg)
     - **Boot Disk:**
         - OS: **Debian GNU/Linux 12 (Bookworm).**
         - Disk Type: **SSD Persistent Disk.**
         - Size: **50GB.**
-        ![T-Pot Honeypot](/images/tpot-3.jpg)
+        ![T-Pot setup step](/images/tpot-3.jpg)
 
 ---
 
@@ -82,7 +58,7 @@ We need two firewall rules for T-Pot:
     - **IP Ranges:** Private IP range of your VM (you can get this from the VM details).
     - **Protocols and Ports:** Allow TCP on ports **64294, 64295, and 64297.**
 
-        ![T-Pot Honeypot](/images/tpot-4.jpg)
+        ![T-Pot setup step](/images/tpot-4.jpg)
 
 2. **Create Firewall Rule for Lure Ports:**
 
@@ -91,14 +67,14 @@ We need two firewall rules for T-Pot:
     - **IP Ranges:** `0.0.0.0/0`.
     - **Protocols and Ports:** Allow **all protocols and ports.**
 
-        ![T-Pot Honeypot](/images/tpot-5.jpg)
+        ![T-Pot setup step](/images/tpot-5.jpg)
 
 3. **Attach Tags to VM:**
 
     - Go to your VM instance details.
     - Add `tpot-ingress` and `tpot-ports` tags under Network Tags.
 
-        ![T-Pot Honeypot](/images/tpot-6.jpg)
+        ![T-Pot setup step](/images/tpot-6.jpg)
 
 ### Step 3: Connect to Your VM
 
@@ -113,7 +89,7 @@ We need two firewall rules for T-Pot:
 
         {{< /highlight >}}
 
-        ![T-Pot Honeypot](/images/tpot-7.png)
+        ![T-Pot setup step](/images/tpot-7.png)
 
 2. **Download and Install T-Pot:**
 
@@ -124,7 +100,7 @@ We need two firewall rules for T-Pot:
 
     {{< /highlight >}}
 
-        ![T-Pot Honeypot](/images/tpot-8.png)
+        ![T-Pot setup step](/images/tpot-8.png)
 
     - Navigate to the installer directory:
     {{< highlight bash >}}
@@ -140,24 +116,24 @@ We need two firewall rules for T-Pot:
 
     {{< /highlight >}}
 
-        ![T-Pot Honeypot](/images/tpot-9.png)
+        ![T-Pot setup step](/images/tpot-9.png)
 
 3. **Complete Installation:**
 
     - Choose **T-Pot Standard / HIVE** installation.
-        ![T-Pot Honeypot](/images/tpot-10.png)
+        ![T-Pot setup step](/images/tpot-10.png)
     - Set a username and password for the Web Admin UI.
-        ![T-Pot Honeypot](/images/tpot-11.png)
+        ![T-Pot setup step](/images/tpot-11.png)
     - Confirm and let the script install the necessary components. This might take some time.
     - Once installation is complete, your SSH connection will reset because T-Pot disables port 22.
-        ![T-Pot Honeypot](/images/tpot-12.png)
+        ![T-Pot setup step](/images/tpot-12.png)
 
 4. **Post-Installation Steps**
 
     1.  **Reconnect via Port 64295:**
 
         - Use SSH to Connect to the VM through GCP Console (Custom Port):
-            ![T-Pot Honeypot](/images/tpot-13.jpg)
+            ![T-Pot setup step](/images/tpot-13.jpg)
 
     2. **Verify T-Pot Services:**
 
@@ -169,7 +145,7 @@ We need two firewall rules for T-Pot:
             {{< /highlight >}}
         - Look for the **Up** status for all honeypot services.
 
-            ![T-Pot Honeypot](/images/tpot-14.png)
+            ![T-Pot setup step](/images/tpot-14.png)
 
     3. **Access the Web UI:**
 
@@ -177,7 +153,7 @@ We need two firewall rules for T-Pot:
         - Log in using the credentials you set during installation.
         - Explore T-Pot’s dashboard, attack maps, and data visualizations.
 
-            ![T-Pot Honeypot](/images/tpot-15.png)
+            ![T-Pot setup step](/images/tpot-15.png)
 
 ---
 
@@ -188,14 +164,14 @@ After a few hours, you'll start seeing real attack data. Highlights include:
 - **Logs:** Review honeypot-specific logs for SSH, Telnet, and other protocols.
 - **Threat Analysis:** Investigate vulnerability exploits like CVE-2023-46604 and more.
 
-![T-Pot Honeypot](/images/tpot-16.gif)
-![T-Pot Honeypot](/images/tpot-17.png)
-![T-Pot Honeypot](/images/tpot-18.png)
+![T-Pot setup step](/images/tpot-16.gif)
+![T-Pot setup step](/images/tpot-17.png)
+![T-Pot setup step](/images/tpot-18.png)
 
 ---
 
 ## Conclusion
 
-Deploying T-Pot on GCP is a rewarding exercise for anyone interested in cybersecurity. You now have a fully functional honeypot collecting and visualizing attack data. Experiment with different configurations, analyze the results, and gain valuable insights into attack patterns.
+T-Pot is now running on GCP, collecting and visualizing attack data. From here, try different configurations and compare the attack patterns they attract.
 
-Remember, always monitor your GCP billing to avoid unexpected charges. Enjoy exploring the fascinating world of honeypots with T-Pot!
+Keep an eye on GCP billing: the recommended machine type is not free, so stop the VM when you are not using it.

@@ -1,49 +1,19 @@
 ---
-title: "From Alerts to Malware: A CyberOps Associates v1.0 Skill Assessment Guide"
+title: "Investigating a Pushdo Trojan Infection: CyberOps Associate Skills Assessment"
 date: 2024-05-30T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["cybersecurity", "security analysis"]
-tags: ["cybersecurity", "security analysis"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
+description: "A walkthrough of the CyberOps Associate v1.0 skills assessment: triaging alerts in Sguil and Kibana, researching the exploit, and confirming the malware with VirusTotal."
+summary: "A walkthrough of the CyberOps Associate v1.0 skills assessment: triaging alerts in Sguil and Kibana, researching the exploit, and confirming the malware with VirusTotal."
+categories: ["Security"]
+tags: ["cybersecurity", "security analysis", "sguil", "kibana"]
+showToc: true
+TocOpen: false
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/cyberops-associate-v1-0-skills-assessment-1.jpg"
+  alt: "Security Onion alert console"
 ---
 
-Have you ever wondered what security analysts actually do? Buckle up, because we're diving into a thrilling investigation of a malware attack! Today's culprit? The notorious Pushdo trojan.
-
-This post will take you through a simulated security assessment, mimicking the thought process and steps involved in uncovering malicious activity. We'll dissect alerts, explore the tools used for analysis, and ultimately expose the tricks employed by Pushdo.
-
-So, grab a cup of coffee (or your beverage of choice), and let's embark on this malware takedown adventure!
-
-# CyberOps Associates v1.0 - Skills Assessment
+This post is my walkthrough of the Cisco CyberOps Associate v1.0 skills assessment: a simulated investigation of a Pushdo trojan infection. It follows the analyst's workflow step by step: triaging alerts, researching the exploit, and confirming the malware.
 
 ## Introduction
 
@@ -76,7 +46,7 @@ In this part, you will review the alerts listed in Security Onion VM and gather 
 
 a. Log into Security Onion VM using with the username **analyst** and password **cyberops.**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-1.jpg)
+![Skills assessment: Step 1: Verify the status of services](/images/cyberops-associate-v1-0-skills-assessment-1.jpg)
 
 b. Open a terminal window. Enter the ``sudo so-status`` command to verify that all the services are ready.
 
@@ -99,18 +69,18 @@ Status: Elastic stack
 
 {{< /highlight >}}
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-2.jpg)
+![Skills assessment: Step 1: Verify the status of services](/images/cyberops-associate-v1-0-skills-assessment-2.jpg)
 
 c. When the nsm service is ready, log into Sguil or Kibana with the username **analyst** and password **cyberops.**
 
 > Open **Sguil** using the shortcut on the **desktop**. Log in with the username "**analyst**" and the password "**cyberops**". Click "**Select All**" to select the interfaces, and then click "**Start SGUIL**".
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-3.jpg)
+![Skills assessment: Step 1: Verify the status of services](/images/cyberops-associate-v1-0-skills-assessment-3.jpg)
 
 
 #### Step 2: Gather basic information.
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-4.jpg)
+![Skills assessment: Step 2: Gather basic information.](/images/cyberops-associate-v1-0-skills-assessment-4.jpg)
 
 a. Identify time frame of the Pushdo trojan attack, including the date and approximate time.
 
@@ -166,8 +136,8 @@ a. Based on the alerts, what is the IP and MAC addresses of the infected compute
 
 >Right-click **Alert ID: 5410** and select **NetworkMiner**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-5.jpg)
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-6.jpg)
+![Skills assessment: Step 1: Infected host](/images/cyberops-associate-v1-0-skills-assessment-5.jpg)
+![Skills assessment: Step 1: Infected host](/images/cyberops-associate-v1-0-skills-assessment-6.jpg)
 
 Based on the alerts, here are the requested details:
 
@@ -183,7 +153,7 @@ b. Based on the alerts, when (date and time in UTC) and how was the PC infected?
 
 > On **NetworkMiner** windows, click **Files** tab to determine date and time in UTC:
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-7.jpg)
+![Skills assessment: Step 1: Infected host](/images/cyberops-associate-v1-0-skills-assessment-7.jpg)
 
 Based on the alerts, here are the requested details:
 
@@ -205,7 +175,7 @@ parameters are present in the HTTP request, Pushdo delivers one or more executab
 The type of malware downloaded by Pushdo is determined by the value following the "s-underscore" part 
 of the URL.
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-8.jpg)
+![Skills assessment: Step 1: Infected host](/images/cyberops-associate-v1-0-skills-assessment-8.jpg)
 
 Pushdo gathers various information from the victim's system, including their IP address, administrative 
 privileges status, primary hard drive serial number obtained through SMART_RCV_DRIVE_DATA IO 
@@ -219,15 +189,15 @@ a. Based on the alerts associated with HTTP GET request, what files were downloa
 
 >Right-click **Alert ID: 5410**, then select **Transcript**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-9.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-9.jpg)
 
 >Right-click **Alert ID: 5420**, then select **Transcript**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-10.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-10.jpg)
 
 >Right-click **Alert ID: 5421**, then select **Transcript**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-11.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-11.jpg)
 
 Based on the alerts, here are the requested details:
 
@@ -243,13 +213,13 @@ wp.exe – vantagepointtechnologies.com/wp.exe
 
 >Utilize the **NetworkMiner** tool in the following manner: Right-click **Alert ID: 5410**, choose **NetworkMiner**, then navigate to the **Files** tab. Right-click on the first line and select **Calculate MD5 / SHA1 / SHA256 hash.**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-12.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-12.jpg)
 
 >Provide the **SHA256** hash for the files **trow.exe** and **wp.exe** corresponding to **Alert IDs 5420 and 5421.**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-13.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-13.jpg)
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-14.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-14.jpg)
 
 Based on the results, here are the requested details:
 
@@ -265,10 +235,10 @@ b. Navigate to www.virustotal.com input the SHA256 hash to determine if these we
 
 >Open the Chromium web browser, navigate to www.virustotal.com, click on "**Search**" tab and enter the **hash.**
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-15.jpg)
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-16.jpg)
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-17.jpg)
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-18.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-15.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-16.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-17.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-18.jpg)
 
 Based on the results, here are the requested details:
 
@@ -280,7 +250,7 @@ Based on the results, here are the requested details:
 
 c. Examine other alerts associated with the infected host during this timeframe and record your findings
 
-![Screenshoot](/images/cyberops-associate-v1-0-skills-assessment-19.jpg)
+![Skills assessment: Step 2: Examine the exploit.](/images/cyberops-associate-v1-0-skills-assessment-19.jpg)
 
 Based on the alerts, here are the requested details:
 
@@ -294,6 +264,6 @@ The destination IP was 208.67.222.222
 
 #### Step 3: Report Your Findings
 
-Summarizes your findings based on the information you have gathered from the previous parts, summarize your findings.
+Summarize your findings based on the information gathered in the previous parts.
 
 >A PC with IP address 192.168.1.96, running Windows, was compromised after accessing a malicious domain via a DNS query. The Pushdo trojan infected the system, disguising itself as an Apache web server by listening on port 80, making detection difficult. Once inside, Pushdo downloaded and installed additional malware: gerv.gun, trow.exe, and wp.exe. These files were confirmed as malicious through VirusTotal analysis, which showed detection by multiple antivirus engines. This incident emphasizes the importance of strong cybersecurity measures, including monitoring DNS activity and promptly addressing security anomalies.

@@ -1,43 +1,19 @@
 ---
-title: "Getting Started with Your New Application on OpenResty Edge: An Easy-to-Follow Tutorial"
+title: "Setting Up a New Application on OpenResty Edge"
 date: 2024-09-06T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["cybersecurity", "OpenResty", "Web Application Firewall"]
-tags: ["cybersecurity", "OpenResty", "Web Application Firewall"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
+description: "A step-by-step guide to creating an application on OpenResty Edge and configuring page rules, upstreams, and SSL before releasing it."
+summary: "A step-by-step guide to creating an application on OpenResty Edge and configuring page rules, upstreams, and SSL before releasing it."
+categories: ["Security"]
+tags: ["cybersecurity", "openresty", "web application firewall"]
+showToc: true
+TocOpen: false
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/openresty-1.jpg"
+  alt: "OpenResty Edge dashboard"
 ---
 
-Welcome aboard! If you’re gearing up to launch a new application on **OpenResty Edge**, you’re in the right place. Whether you’re a seasoned pro or just starting out, I’ll walk you through every step of the way with a dash of fun. Grab your favorite drink, settle in, and let’s dive into this setup adventure!
+This guide walks through creating a new application on **OpenResty Edge** and configuring it for production: page rules, upstreams, and SSL, followed by the release.
 
 ---
 
@@ -47,24 +23,24 @@ OpenResty Edge is a powerful platform designed to manage and deliver your applic
 
 ---
 
-## Let's Get Started!
+## Step-by-step guide
 
 ### Step 1: Creating Your New Application
 
-Let’s get that new app live and kicking! Here’s how to create your first application on OpenResty Edge.
+Start by creating the application in the OpenResty Edge dashboard.
 
 1. **Login to Your OpenResty Edge Dashboard**
 
     - Head over to the OpenResty Edge dashboard and log in using your credentials.
     
-        ![Screenshoot](/images/openresty-1.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-1.jpg)
 
 2. **Navigate to the Applications Section**
 
     - Once you’re logged in, click on **Applications** from the top menu.
     - Inside the **Applications** section, click on the **Create New App** button to start the process.
 
-        ![Screenshoot](/images/openresty-2.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-2.jpg)
 
 3. **Fill Out the Application Details**
 
@@ -74,7 +50,7 @@ Let’s get that new app live and kicking! Here’s how to create your first app
         - **HTTPS Port**: Set to `443` for secure traffic.
         - **Label**: Give your app a memorable label, like `Create a New Example App`.
 
-        ![Screenshoot](/images/openresty-3.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-3.jpg)
 
     - Once you’ve filled everything out, click **Save!**
 
@@ -96,7 +72,7 @@ Now, let’s configure some important rules to control how traffic behaves for y
 
         {{< /highlight >}}
 
-        ![Screenshoot](/images/openresty-4.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-4.jpg)
 
     - This rule does two things:
         - Blocks traffic from the IP `192.168.100.1`.
@@ -108,7 +84,7 @@ Now, let’s configure some important rules to control how traffic behaves for y
 
     Let’s move on to setting up some common rules you'll probably need.
 
-    ![Screenshoot](/images/openresty-10.jpg)
+    ![OpenResty Edge configuration step](/images/openresty-10.jpg)
 
     **Redirect HTTP to HTTPS**
 
@@ -122,7 +98,7 @@ Now, let’s configure some important rules to control how traffic behaves for y
         - **Operator** → **String =**
         - **Value** → **http**
 
-        ![Screenshoot](/images/openresty-5.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-5.jpg)
 
     - Add the action:
         - **Action Type** → **Redirect**
@@ -131,7 +107,7 @@ Now, let’s configure some important rules to control how traffic behaves for y
         - **Scheme** → Set this to **https**.
         - **Status** Code → Set to **302 Moved Temporarily**.
 
-            ![Screenshoot](/images/openresty-6.jpg)
+            ![OpenResty Edge configuration step](/images/openresty-6.jpg)
 
 
     - This will ensure all users trying to access your site via HTTP will be securely redirected to HTTPS.
@@ -145,17 +121,17 @@ Now, let’s configure some important rules to control how traffic behaves for y
         - **Variable** → **Host**
         - **Value** → Your domain (e.g., `tomi-example.co.id`).
 
-            ![Screenshoot](/images/openresty-7.jpg)
+            ![OpenResty Edge configuration step](/images/openresty-7.jpg)
 
     - Add the following actions:
         - **Set Proxy Header**: Set the **Host** header with your domain name.
         - **Append Proxy Header**: Append the **X-Forwarded-For** header with the client address.
 
-            ![Screenshoot](/images/openresty-8.jpg)
+            ![OpenResty Edge configuration step](/images/openresty-8.jpg)
 
     - Under **Proxy** settings, turn **Proxy** On and select the upstream server you created earlier.
 
-        ![Screenshoot](/images/openresty-9.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-9.jpg)
 
     **Custom Edge Language Rules at the End of This Page**
     
@@ -179,14 +155,14 @@ Now, let’s configure some important rules to control how traffic behaves for y
 
         {{< /highlight >}}
 
-        ![Screenshoot](/images/openresty-11.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-11.jpg)
 
     - Here's the breakdown:
         - **JavaScript and CSS files**: Cached for **7 days**.
         - **Other files like images**: Cached for **365 days**.
         - **Cache-Control Header**: Tells browsers to keep these files for the specified period, which helps make repeat visits faster.
 
-    - Once you’ve added these caching rules, be sure to click **Save** to lock it in place.
+    - Once you’ve added these caching rules, be sure to click **Save** to lock it in place.
 
 ---
 
@@ -206,15 +182,14 @@ Next, let’s set up the backend server where your app will forward requests.
         - **Weight**: Set to **1**.
         - **Enabled**: Switch this **On**.
 
-            ![Screenshoot](/images/openresty-12.jpg)
+            ![OpenResty Edge configuration step](/images/openresty-12.jpg)
 
-            ![Screenshoot](/images/openresty-13.jpg)
+            ![OpenResty Edge configuration step](/images/openresty-13.jpg)
 
 3. **Save the Upstream**
 
     - Click **Save** to apply the settings.
 
-    <!-- ![Screenshoot](/images/openresty-14.jpg) -->
 
 ### Step 4: Configuring SSL
 
@@ -224,17 +199,17 @@ It’s time to secure your app with SSL! Here’s how to configure SSL certifica
 
     - In the **SSL** menu, you'll see a table to manage certificates. Make sure all of these details are in order before proceeding:
 
-        ![Screenshoot](/images/openresty-15.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-15.jpg)
 
-        ![Screenshoot](/images/openresty-16.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-16.jpg)
 
-        ![Screenshoot](/images/openresty-17.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-17.jpg)
 
 2. **Check Gateway Clusters**
 
     - Double-check that the IP addresses in the Gateway Clusters tab match your domain's setup to avoid connection issues.
 
-        ![Screenshoot](/images/openresty-18.jpg)
+        ![OpenResty Edge configuration step](/images/openresty-18.jpg)
 
 ---
 
@@ -243,13 +218,11 @@ It’s time to secure your app with SSL! Here’s how to configure SSL certifica
 Once all configurations are in place, hit the **Release** button to make your application live.
 
 
-![Screenshoot](/images/openresty-19.jpg)
+![OpenResty Edge configuration step](/images/openresty-19.jpg)
 
-That’s it! Your app is now fully configured and live on OpenResty Edge. If you need help or have questions, feel free to reach out. Enjoy your new app setup!
+That’s it! Your app is now fully configured and live on OpenResty Edge. If you need help or have questions, feel free to reach out. Enjoy your new app setup!
 
 ---
 
 ## Conclusion
-And that's a wrap! You've successfully created your application, set up page rules, caching, and all the necessary configurations to get your app up and running on OpenResty Edge. With these steps in place, your app will be secure, fast, and ready for the world to see.
-
-If you ever need to tweak or update things, just refer back to this guide. Happy deploying, and enjoy your smooth sailing with OpenResty Edge!
+The application is now created, configured with page rules, upstreams, and SSL, and released on OpenResty Edge. When something needs to change later, update the relevant section and release again.

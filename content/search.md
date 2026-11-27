@@ -1,8 +1,8 @@
 ---
-title: "Search" # in any language you want
-layout: "search" # necessary for search
-# url: "/archive"
-# description: "Description for Search"
-summary: "search"
-placeholder: "What do you want to know?"
+title: "Search"
+layout: "search"
+summary: "Search all posts"
+description: "Search projects, security write-ups, and certifications."
+placeholder: "Search by topic, tool, or project name"
+searchHidden: true
 ---

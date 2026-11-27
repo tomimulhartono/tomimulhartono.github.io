@@ -1,112 +1,56 @@
 ---
-title: "Next-Gen Stakeholder Solutions: How SIMONA BIDUAN Redefines Complaint Management"
+title: "SIMONA BIDUAN: Stakeholder Complaint Monitoring System"
 date: 2023-11-27T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["development"]
-tags: ["simona biduan", "php", "codeigniter", "mysql"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
+description: "A complaint management and monitoring system I built from scratch with CodeIgniter 3 and MySQL, giving stakeholders a single portal and real-time status tracking."
+summary: "A complaint management and monitoring system I built from scratch with CodeIgniter 3 and MySQL, giving stakeholders a single portal and real-time status tracking."
+categories: ["Projects"]
+tags: ["simona biduan", "php", "codeigniter", "mysql"]
+showToc: true
+TocOpen: false
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/simona.jpg"
+  alt: "SIMONA BIDUAN dashboard"
 ---
 
-![SIMONA BIDUAN](/images/simona.jpg)
+![SIMONA BIDUAN dashboard](/images/simona.jpg)
 
-Imagine dealing with a flood of complaints every day without a clear system to organize, track, or resolve them. That was the challenge for **Kemenkumham RI** (Ministry of Law and Human Rights, Indonesia). Complaints were piling up in scattered systems, manual processes slowed things down, and stakeholders had no clue about the status of their issues.
+**SIMONA BIDUAN** (*Sistem Monitoring Pelayanan Bidang Informasi dan Pengaduan Stakeholders*) is a web application I built from scratch between September and November 2023 for **Kemenkumham RI** (Ministry of Law and Human Rights, Indonesia) to manage stakeholder complaints.
 
-That’s where **SIMONA BIDUAN** (short for *Sistem Monitoring Pelayanan Bidang Informasi dan Pengaduan Stakeholders*) comes in—a web application I had the opportunity to create from scratch between September and November 2023.
 
----
+## The problem
 
-## The Problem at a Glance
+1. **No central system:** complaints arrived through separate channels and were handled in separate places.
+2. **Manual processes:** handling each complaint by hand caused delays.
+3. **No visibility:** stakeholders could not see the status of their complaints.
 
-1. **No Central Hub:** Complaints were handled through fragmented systems, creating chaos.
-2. **Manual Hassles:** Inefficient processes led to delays.
-3. **Lack of Transparency:** Stakeholders were left in the dark about complaint statuses.
 
----
+## The solution
 
-## The Solution: SIMONA BIDUAN
+SIMONA BIDUAN brings intake, handling, and reporting into one application, built with **CodeIgniter 3** and **MySQL**.
 
-I built SIMONA BIDUAN to address these pain points, leveraging the **CodeIgniter 3 framework** and a **MySQL database.** The app isn’t just a complaint management tool—it’s a full-blown system for **improving communication,** **streamlining operations,** and **empowering data-driven decisions.**
-
-**Core Features**
-
-1. **Complaint Portal**
-
-    - A one-stop platform for stakeholders to submit complaints, share feedback, and raise issues.
-
-2. **Complaint Management System**
-
-    - Tools for internal teams to review, categorize, and resolve complaints seamlessly.
-
-3. **Real-Time Status Tracking**
-
-    - Keep stakeholders in the loop with progress updates and resolution timelines.
-
-4. **Reports & Analytics**
-
-    - Turn data into insights to improve services and decision-making.
-
----
-
-## Why It Matters
-
-Here’s what SIMONA BIDUAN brings to the table:
-
-1. **Faster Processes:** Manual work? Out. Organized workflows? In.
-2. **Better Communication:** Connect stakeholders and teams more effectively.
-3. **Transparency:** No more mystery around complaint statuses.
-4. **Smarter Decisions:** Analytics to guide meaningful improvements.
-
-A lead from the project summed it up perfectly:
-
->“**SIMONA BIDUAN** has become an invaluable tool for Kemenkumham RI in enhancing service quality and stakeholder satisfaction.”
-
----
-
-## Project Snapshot
-
-| Feature | Description |
+| Feature | What it does |
 | --- | --- |
-| Complaint Portal | Submit complaints, feedback, or report issues—all in one place. |
-| Management System | Review, categorize, and resolve complaints with ease. |
-| Status Tracking | Real-time updates keep stakeholders informed every step of the way. |
-| Reports and Analytics | Generate actionable insights for smarter service improvements. |
-| Tech Stack | CodeIgniter 3 (framework), MySQL (database) |
-| Project Duration | September 2023 - November 2023 |
+| Complaint portal | Stakeholders submit complaints, feedback, and issues in one place. |
+| Management console | Internal teams review, categorize, and resolve complaints. |
+| Status tracking | Stakeholders see progress and resolution timelines in real time. |
+| Reports and analytics | Complaint data becomes input for service improvements. |
 
----
 
-## Wrapping Up
+## Results
 
-Developing SIMONA BIDUAN was an incredible journey. It’s more than an app—it’s a tool that transforms how Kemenkumham RI handles complaints, improves services, and strengthens relationships with stakeholders.
+- **Faster handling:** organized workflows replace manual steps.
+- **Better communication:** stakeholders and internal teams work from the same information.
+- **Transparency:** every complaint has a visible status.
+- **Data-driven decisions:** reports show where services need attention.
 
-Curious to see it in action? Check it out [here](https://simonabiduan.polkam.go.id/)
+> "SIMONA BIDUAN has become an invaluable tool for Kemenkumham RI in enhancing service quality and stakeholder satisfaction." — project lead
+
+
+## Project summary
+
+| | |
+| --- | --- |
+| Stack | CodeIgniter 3, MySQL |
+| Duration | September to November 2023 |
+| Live site | [simonabiduan.polkam.go.id](https://simonabiduan.polkam.go.id/) |

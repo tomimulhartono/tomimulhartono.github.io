@@ -1,90 +1,50 @@
 ---
-title: "Revolutionizing Campus Life: How SITERPADU Transforms Academic Administration at Universitas Jenderal Achmad Yani"
+title: "SITERPADU: Graduation Module for Universitas Jenderal Achmad Yani"
 date: 2023-01-02T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["development"]
-tags: ["siterpadu", "php", "oracle"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
+description: "My contribution to SITERPADU, Unjani's integrated administration system: a graduation module covering registration, financial clearance, and certificate issuance."
+summary: "My contribution to SITERPADU, Unjani's integrated administration system: a graduation module covering registration, financial clearance, and certificate issuance."
+categories: ["Projects"]
+tags: ["siterpadu", "php", "oracle"]
+showToc: true
+TocOpen: false
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/siterpadu.png"
+  alt: "SITERPADU application screen"
 ---
 
-![SITERPADU](/images/siterpadu.png)
+![SITERPADU application screen](/images/siterpadu.png)
 
-Hey, tech enthusiasts! Today, I want to share an exciting chapter in my development journey: working on the **SITERPADU** application. This project, which spanned all of 2022, was an incredible opportunity to dive deep into the world of full-stack development while creating something that truly makes a difference in academic administration.
+Throughout 2022 I worked on **SITERPADU** (*Sistem Terintegrasi Pengelolaan Sumber Daya Universitas Jenderal Achmad Yani*), the university's online platform for academic and administrative processes. My responsibility was the graduation module.
 
----
 
-## What’s SITERPADU All About?
+## About SITERPADU
 
-SITERPADU (short for *Sistem Terintegrasi Pengelolaan Sumber Daya Universitas Jenderal Achmad Yani*) is an online platform designed to simplify and streamline administrative processes for the university. Built with **PHP 5.6** and an **Oracle database**, it features a wide range of modules, including:
+SITERPADU is built with **PHP 5.6** and an **Oracle** database. Its modules include:
 
-- New Student Admissions (PMB)
-- Lecture Scheduling
-- Lecturer and Student Data Management
+- New student admissions (PMB)
+- Lecture scheduling
+- Lecturer and student data management
 
-My focus? Crafting the **Graduation Module**, which helps students navigate their graduation process smoothly and efficiently.
 
----
+## The graduation module
 
-## A Closer Look at the Graduation Module
+The module takes a student from graduation registration to the issued certificate:
 
-This module handles everything related to graduation, from registration to certificate issuance. Here's what it does:
+- **Registration:** students register for graduation and upload the required documents.
+- **Financial clearance:** the system checks that tuition and other obligations are settled first.
+- **Certificate issuance:** certificates are generated automatically for students who meet every requirement.
 
-- **Registration:** Students can sign up for graduation by uploading required documents and completing necessary steps.
-- **Financial Procedures:** Ensures students settle tuition fees and any other financial obligations before graduating.
-- **Certificate Issuance:** Automates certificate generation for students who meet all requirement
 
----
+## Challenges
 
-## Overcoming Challenges
+I joined a project that was already under way, so the first task was to learn the existing codebase and the team's conventions quickly, then build within them rather than around them.
 
-Jumping into an ongoing project was no small feat! I had to quickly familiarize myself with the existing codebase and align with the team's development approach. Adapting to their style while contributing something meaningful taught me a lot about teamwork and problem-solving.
 
-**Biggest Lesson?** Challenges are just opportunities to level up your skills. Dive in, stay curious, and don’t back down.
+## What I took away
 
----
+1. **Collaboration:** a module this size depends on steady communication with the rest of the team.
+2. **Adaptability:** working inside an established codebase means adopting its patterns, not imposing new ones.
+3. **Attention to detail:** in academic administration, a small data error can block a student's graduation, so every rule has to be checked.
 
-## Key Takeaways
-
-Here are some highlights from this experience:
-
-1. **Team Collaboration:** Building something great always takes a team. Learning from others while sharing your knowledge is priceless.
-2. **Adaptability:** Every project is different. Being flexible with new tools and workflows makes you a stronger developer.
-3. **Attention to Detail:** Especially in something like academic administration, precision is key. Mistakes can ripple into bigger issues, so double-checking your work matters.
-
----
-
-## Wrapping Up
-
-Working on SITERPADU was a game-changer. It wasn’t just about writing code—it was about solving real problems, streamlining processes, and creating something that helps thousands of students and staff.
-
-Want to learn more about SITERPADU? Visit their website at [here](https://siterpadu.unjani.ac.id/)
+SITERPADU is available at [siterpadu.unjani.ac.id](https://siterpadu.unjani.ac.id/).

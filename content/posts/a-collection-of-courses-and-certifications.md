@@ -1,51 +1,27 @@
 ---
-title: "Charting My Cyber Security Path: A Collection of Courses and Certifications"
+title: "Cybersecurity Courses and Certifications"
 date: 2025-04-02T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["cybersecurity", "certificates"]
-tags: ["cybersecurity", "certificates"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
+draft: false
+description: "A running record of the cybersecurity courses and certifications I have completed, with issuers, dates, and credential links for verification."
+summary: "A running record of the cybersecurity courses and certifications I have completed, with issuers, dates, and credential links for verification."
+categories: ["Certifications"]
+tags: ["cybersecurity", "certifications"]
 showToc: true
 TocOpen: false
-draft: false
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
 cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+  image: "/images/itbox1.jpg"
+  alt: "ITBOX Cyber Security Course Level Basic certificate"
 ---
 
-Hey there! Welcome to my cyber security collection. If you’re here, you probably share a love for all things tech and security like I do. Over time, I've dived into various courses and earned certifications that have shaped my journey in cyber security. Below is a showcase of what I've accomplished so far, along with the skills I've picked up along the way.
+This page collects the cybersecurity courses and certifications I have completed. Each entry lists the issuer, issue date, and a credential link where one is available, so anything here can be verified.
 
-## Why Cyber Security?
+## Why cybersecurity
 
-Let’s face it—cyber threats aren’t going anywhere. Every day, there’s something new on the horizon, and that’s what makes cyber security so exciting. It’s a field that’s constantly evolving, requiring a mix of creativity, problem-solving, and technical know-how. I got hooked early on, and since then, I've been on a mission to stay ahead of the curve, one course at a time.
+Threats keep changing, and so do the defenses. The field rewards curiosity, problem-solving, and steady technical practice, which is why I keep building on these foundations one course at a time.
 
-## My Courses & Certifications
+## Courses and certifications
 
-Here’s a rundown of the courses and certifications that have been pivotal in my journey:
+Listed in the order I completed them:
 
 ---
 
@@ -55,7 +31,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 139041068-139313E0B-1274190E0 
 - ***Credential URL:*** [[Click here]](https://itbox.id/certificate-verifier/139041068-139313E0B-1274190E0/)
 
-    ![Certificate](/images/itbox1.jpg)
+    ![Certificate: Cyber Security Course Level Basic](/images/itbox1.jpg)
 
 ---
 
@@ -65,7 +41,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 139041068-13921D4B5-1274190E0
 - ***Credential URL:*** [[Click here]](https://itbox.id/certificate-verifier/139041068-13921D4B5-1274190E0/)
 
-    ![Certificate](/images/itbox2.jpg)
+    ![Certificate: Cyber Security Course Level Intermediate](/images/itbox2.jpg)
 
 ---
 
@@ -75,7 +51,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 139041068-13921FA34-1274190E0
 - ***Credential URL:*** [[Click here]](https://itbox.id/certificate-verifier/139041068-13921FA34-1274190E0/)
 
-    ![Certificate](/images/itbox3.jpg)
+    ![Certificate: Cyber Security Course Level Advanced](/images/itbox3.jpg)
 
 ---
 
@@ -85,7 +61,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 41656/570/SNBR/BOOTCAMP/II/2024
 - ***Credential URL:*** [[Click here]](https://sanbercode.com/certificate/in/4dc8ef1c-bb90-49f2-b7a1-113238423ed1)
 
-    ![Certificate](/images/sanbercode.jpg)
+    ![Certificate: Cyber Security : Become a Pentester and Bug Hunter](/images/sanbercode.jpg)
 
 ---
 
@@ -95,7 +71,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 8399810
 - ***Credential URL:*** [[Click here]](https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXcVMjkwkmEwuXVKOjTHZ50xa5CkojfuJz0ki5sCSVhk7Tf/hwpIbPahRfHWZdTyKHDxSLPoqfoilKzYwVjmGfPQ=)
 
-    ![Certificate](/images/cap.jpg)
+    ![Certificate: Certified AppSec Practitioner (CAP)](/images/cap.jpg)
 
 ---
 
@@ -105,7 +81,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 4aaf70d3-6427-4e7e-b396-7a4969d80938
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/4aaf70d3-6427-4e7e-b396-7a4969d80938/public_url)
 
-    ![Certificate](/images/cisco.jpg)
+    ![Certificate: Introduction to Cybersecurity](/images/cisco.jpg)
 
 ---
 
@@ -115,7 +91,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** MS-WBR-2024-0303
 - ***Credential URL:*** [[Click here]](https://drive.google.com/drive/folders/1t-2lNTP73cCILhuE_qepxhfOyU9bRCos)
 
-    ![Certificate](/images/how-to-kick-starting-career-into-cyber-security.jpg)
+    ![Certificate: How To Kick Starting Career Into Cyber Security](/images/how-to-kick-starting-career-into-cyber-security.jpg)
 
 ---
 
@@ -125,7 +101,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** b5904ce9-d877-4b3d-8dab-578e5a6082a8
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/b5904ce9-d877-4b3d-8dab-578e5a6082a8/public_url)
 
-    ![Certificate](/images/ethical-hacker.jpg)
+    ![Certificate: Ethical Hacker](/images/ethical-hacker.jpg)
 
 ---
 
@@ -135,7 +111,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 3d183a5c-0b23-46ba-9e98-1fec2c098bc5
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/3d183a5c-0b23-46ba-9e98-1fec2c098bc5)
 
-    ![Certificate](/images/endpoint-security.jpg)
+    ![Certificate: Endpoint Security](/images/endpoint-security.jpg)
 
 ---
 
@@ -145,7 +121,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** PKMI01105241434
 - ***Credential URL:*** [[Click here]](https://www.cyberacademy.id/certificate/PKMI01105241434)
 
-    ![Certificate](/images/introduction-to-information-security.jpg)
+    ![Certificate: Introduction to Information Security](/images/introduction-to-information-security.jpg)
 
 ---
 
@@ -155,7 +131,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** CCFB01105241464
 - ***Credential URL:*** [[Click here]](https://www.cyberacademy.id/certificate/CCFB01105241464)
 
-    ![Certificate](/images/classical-cryptography-for-beginner.jpg)
+    ![Certificate: Classical Cryptography for Beginner](/images/classical-cryptography-for-beginner.jpg)
 
 ---
 
@@ -165,7 +141,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 57e02bc3-f637-46de-a205-e5459ed5296e
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/57e02bc3-f637-46de-a205-e5459ed5296e/public_url)
 
-    ![Certificate](/images/cyber-threat-management.jpg)
+    ![Certificate: Cyber Threat Management](/images/cyber-threat-management.jpg)
 
 ---
 
@@ -175,7 +151,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 16621287-2b34-4d79-a992-e86fad168f4a
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/16621287-2b34-4d79-a992-e86fad168f4a/public_url)
 
-    ![Certificate](/images/cyberops-associate.jpg)
+    ![Certificate: CyberOps Associate](/images/cyberops-associate.jpg)
 
 ---
 
@@ -185,7 +161,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** UC-a280b4bb-c17c-446b-9e66-7ee4fc8ff9ea
 - ***Credential URL:*** [[Click here]](https://ude.my/UC-a280b4bb-c17c-446b-9e66-7ee4fc8ff9ea)
 
-    ![Certificate](/images/ccna-udemy.jpg)
+    ![Certificate: Cisco CCNA Packet Tracer Ultimate labs: CCNA 200-301 labs](/images/ccna-udemy.jpg)
 
 ---
 
@@ -193,9 +169,9 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Organization:*** Digital Talent Scholarship
 - ***Issue Date:*** June 20, 2024
 - ***Credential ID:*** 1987850840-138/PROA/BLSDM.Kominfo/2024
-- ***Credential URL:*** [[Click here]](https://digitalent.kominfo.go.id/cek-sertifikat?registrasi=1987850840-138)
+- ***Credential URL:*** [[Click here]](https://digitalent.komdigi.go.id/cek-sertifikat?registrasi=1987850840-138)
 
-    ![Certificate](/images/cyberops-associate-digital-talent-scholarship-2024.jpg)
+    ![Certificate: CyberOps Associate Professional Academy](/images/cyberops-associate-digital-talent-scholarship-2024.jpg)
 
 ---
 
@@ -205,7 +181,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** UC-8cc0fbe9-cd38-4b01-a3d2-13bca01c2b34
 - ***Credential URL:*** [[Click here]](https://ude.my/UC-8cc0fbe9-cd38-4b01-a3d2-13bca01c2b34)
 
-    ![Certificate](/images/wireshark-udemy.jpg)
+    ![Certificate: Getting Started with Wireshark: The Ultimate Hands-On Course](/images/wireshark-udemy.jpg)
 
 ---
 
@@ -215,7 +191,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** f7a6c0989cded94b0a4627df2f85b62864fb9fc97f66eb1b6708ff20d3f547a4
 - ***Credential URL:*** [[Click here]](https://www.linkedin.com/learning/certificates/f7a6c0989cded94b0a4627df2f85b62864fb9fc97f66eb1b6708ff20d3f547a4)
 
-    ![Certificate](/images/linkedin-1.jpg)
+    ![Certificate: The Cybersecurity Threat Landscape](/images/linkedin-1.jpg)
 
 ---
 
@@ -225,7 +201,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** e6dc4b96e350074f0e38b74309df76a013bfe3189baf9361a04d63df50c05985
 - ***Credential URL:*** [[Click here]](https://www.linkedin.com/learning/certificates/e6dc4b96e350074f0e38b74309df76a013bfe3189baf9361a04d63df50c05985)
 
-    ![Certificate](/images/linkedin-2.jpg)
+    ![Certificate: Cybersecurity Awareness: Cybersecurity Terminology](/images/linkedin-2.jpg)
 
 ---
 
@@ -235,7 +211,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** e24a7755c1c165184712aaeb995724ef13d163515a0dbc89c1327045db7a1b9d
 - ***Credential URL:*** [[Click here]](https://www.linkedin.com/learning/certificates/e24a7755c1c165184712aaeb995724ef13d163515a0dbc89c1327045db7a1b9d)
 
-    ![Certificate](/images/linkedin-3.jpg)
+    ![Certificate: Cybersecurity Foundations](/images/linkedin-3.jpg)
 
 ---
 
@@ -245,7 +221,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** c5cac43ffde21e5180fe0c8849e9c93b01bfd659d2957fa0f6740542ea2baaf9
 - ***Credential URL:*** [[Click here]](https://www.linkedin.com/learning/certificates/c5cac43ffde21e5180fe0c8849e9c93b01bfd659d2957fa0f6740542ea2baaf9)
 
-    ![Certificate](/images/linkedin-4.jpg)
+    ![Certificate: Microsoft Copilot for Security](/images/linkedin-4.jpg)
 
 ---
 
@@ -253,9 +229,9 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Organization:*** Microsoft/LinkedIn Learning
 - ***Issue Date:*** July 15, 2024
 - ***Credential ID:*** 6d039adf0f61a80a3bb32a85c8cb2e1503c883413ee6382aafb7c616f2ff1133
-- ***Credential URL:*** [[Click here]](https://www.linkedin.com/learning/certificates/6d039adf0f61a80a3bb32a85c8cb2e1503c883413ee6382aafb7c616f2ff11339)
+- ***Credential URL:*** [[Click here]](https://www.linkedin.com/learning/certificates/6d039adf0f61a80a3bb32a85c8cb2e1503c883413ee6382aafb7c616f2ff1133)
 
-    ![Certificate](/images/linkedin-5.jpg)
+    ![Certificate: Career Essentials in Cybersecurity by Microsoft and LinkedIn](/images/linkedin-5.jpg)
 
 ---
 
@@ -263,9 +239,9 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Organization:*** Udemy
 - ***Issue Date:*** August 10, 2024
 - ***Credential ID:*** UC-bb954e39-3370-4b07-9255-c30169f40f1b
-- ***Credential URL:*** [[Click here]](https://ude.my/UC-bb954e39-3370-4b07-9255-c30169f40f1b9)
+- ***Credential URL:*** [[Click here]](https://ude.my/UC-bb954e39-3370-4b07-9255-c30169f40f1b)
 
-    ![Certificate](/images/wireshark-packet-analysis-and-ethical-hacking-core-skills.jpg)
+    ![Certificate: Wireshark: Packet Analysis and Ethical Hacking: Core Skills](/images/wireshark-packet-analysis-and-ethical-hacking-core-skills.jpg)
 
 ---
 
@@ -275,7 +251,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 6e02cf66
 - ***Credential URL:*** [[Click here]](https://app.kajabi.com/certificates/6e02cf66)
 
-    ![Certificate](/images/cybersecurity-awareness-professional-certification.jpg)
+    ![Certificate: Cybersecurity Awareness Professional Certification](/images/cybersecurity-awareness-professional-certification.jpg)
 
 ---
 
@@ -285,7 +261,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 9094235
 - ***Credential URL:*** [[Click here]](https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXdNhYCsdjBPabpAF+lLf+yjZ74NiqNfH+dOy+tWAqXyUrnw9M6PJZhqzP5nEFDYtX2rlQtiMTZrnUbY5x1CUMBE=)
 
-    ![Certificate](/images/cnsp.jpg)
+    ![Certificate: Certified Network Security Practitioner (CNSP)](/images/cnsp.jpg)
 
 ---
 
@@ -295,7 +271,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW283240900149075
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-1.png)
+    ![Certificate: Account Security on Alibaba Cloud](/images/aca-1.png)
 
 ---
 
@@ -305,7 +281,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW254240900154236
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-2.png)
+    ![Certificate: Best Practices for Security on the Cloud](/images/aca-2.png)
 
 ---
 
@@ -315,7 +291,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW253241000158863
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-3.png)
+    ![Certificate: Network Security on Alibaba Cloud](/images/aca-3.png)
 
 ---
 
@@ -325,7 +301,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW303241000160404
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-4.png)
+    ![Certificate: Basics of Cloud Security](/images/aca-4.png)
 
 ---
 
@@ -335,7 +311,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW304241000161444
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-5.png)
+    ![Certificate: Cloud Security at the Workspace](/images/aca-5.png)
 
 ---
 
@@ -345,7 +321,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW305241000163398
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-6.png)
+    ![Certificate: CI/CD Essentials](/images/aca-6.png)
 
 ---
 
@@ -355,7 +331,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 1ACA-H-0120241000014036
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-7.png)
+    ![Certificate: Alibaba Cloud Certified Associate Business User Hands-On](/images/aca-7.png)
 
 ---
 
@@ -365,7 +341,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW306241000165066
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-8.png)
+    ![Certificate: Cybersecurity Starts with Me](/images/aca-8.png)
 
 ---
 
@@ -375,7 +351,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFW179241000166219
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-9.png)
+    ![Certificate: Application Security on Cloud](/images/aca-9.png)
 
 ---
 
@@ -385,7 +361,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** ACFS01241000167232
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-10.jpg)
+    ![Certificate: Cloud Platform Security Overview](/images/aca-10.jpg)
 
 ---
 
@@ -395,7 +371,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** IACA02241000168561L
 - ***Credential URL:*** -
 
-    ![Certificate](/images/aca-11.png)
+    ![Certificate: Alibaba Cloud Certified Associate Cloud Security](/images/aca-11.png)
 
 ---
 
@@ -403,9 +379,9 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Organization:*** Digital Talent Scholarship
 - ***Issue Date:*** October 29, 2024
 - ***Credential ID:*** 1989401840-177/PROA/BLSDM.Kominfo/2024
-- ***Credential URL:*** [[Click here]](https://digitalent.kominfo.go.id/cek-sertifikat?registrasi=1989401840-177)
+- ***Credential URL:*** [[Click here]](https://digitalent.komdigi.go.id/cek-sertifikat?registrasi=1989401840-177)
 
-    ![Certificate](/images/aca-12.jpg)
+    ![Certificate: Alibaba Cloud Security Professional Academy](/images/aca-12.jpg)
 
 ---
 
@@ -415,7 +391,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** UC-6b27d445-e8a7-4d8a-91bf-bd46106cc320
 - ***Credential URL:*** [[Click here]](https://ude.my/UC-6b27d445-e8a7-4d8a-91bf-bd46106cc320)
 
-    ![Certificate](/images/nmap.jpg)
+    ![Certificate: Nmap for Ethical Hackers - The Ultimate Hands-On Course](/images/nmap.jpg)
 
 ---
 
@@ -425,7 +401,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** UC-ed7d1a58-16e4-48bd-8ae9-1baedad2cc6a
 - ***Credential URL:*** [[Click here]](https://ude.my/UC-ed7d1a58-16e4-48bd-8ae9-1baedad2cc6a)
 
-    ![Certificate](/images/open-ssl.jpg)
+    ![Certificate: Learn OpenSSL with a real world cheatsheet](/images/open-ssl.jpg)
 
 ---
 
@@ -435,7 +411,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** -
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/716a1f3d-2b11-4bdc-8ea7-b5af5823e6d8/public_url)
 
-    ![Certificate](/images/fcf-1.jpg)
+    ![Certificate: FCF - Introduction to the Threat Landscape 2.0 Self-Paced](/images/fcf-1.jpg)
 
 ---
 
@@ -445,7 +421,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** -
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/c57a5661-87af-481c-a785-8c2683247126/public_url)
 
-    ![Certificate](/images/fcf-2.jpg)
+    ![Certificate: FCF - Getting Started in Cybersecurity 2.0 Self-Paced](/images/fcf-2.jpg)
 
 ---
 
@@ -455,7 +431,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** -
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/7b870eea-9abc-4959-adea-d77bf579d8fc/public_url)
 
-    ![Certificate](/images/fcf-3.jpg)
+    ![Certificate: FCF - Technical Introduction to Cybersecurity 1.0 Self-Paced](/images/fcf-3.jpg)
 
 ---
 
@@ -465,7 +441,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 2493987785TM
 - ***Credential URL:*** [[Click here]](https://training.fortinet.com/admin/tool/certificate/index.php?code=2493987785TM)
 
-    ![Certificate](/images/fcf.jpg)
+    ![Certificate: Fortinet Certified Fundamentals in Cybersecurity](/images/fcf.jpg)
 
 ---
 
@@ -475,7 +451,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** -
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/c0065f18-500b-4d78-bdad-b7f32387b222/public_url)
 
-    ![Certificate](/images/fca-1.jpg)
+    ![Certificate: FCA - FortiGate 7.4 Operator Self-Paced](/images/fca-1.jpg)
 
 ---
 
@@ -485,7 +461,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 8501061147TM
 - ***Credential URL:*** [[Click here]](https://training.fortinet.com/admin/tool/certificate/index.php?code=8501061147TM)
 
-    ![Certificate](/images/fca.jpg)
+    ![Certificate: Fortinet Certified Associate in Cybersecurity](/images/fca.jpg)
 
 ---
 
@@ -495,7 +471,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 9fa11fa5-a8c8-45e3-9a45-b67b7e1ebbbd
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/9fa11fa5-a8c8-45e3-9a45-b67b7e1ebbbd/public_url)
 
-    ![Certificate](/images/gsb-1.png)
+    ![Certificate: Google Cloud Cybersecurity Certificate](/images/gsb-1.png)
 
 ---
 
@@ -505,7 +481,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 367dcfe4-6c21-4737-ac88-0603bdb71b8f
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/367dcfe4-6c21-4737-ac88-0603bdb71b8f/public_url)
 
-    ![Certificate](/images/gsb-2.png)
+    ![Certificate: Implement Cloud Security Fundamentals on Google Cloud](/images/gsb-2.png)
 
 ---
 
@@ -515,7 +491,7 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** d8300371-2d23-4b12-8db2-f28b909d9d3e
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/d8300371-2d23-4b12-8db2-f28b909d9d3e/public_url)
 
-    ![Certificate](/images/gsb-3.png)
+    ![Certificate: Build a Secure Google Cloud Network](/images/gsb-3.png)
 
 ---
 
@@ -525,14 +501,14 @@ Here’s a rundown of the courses and certifications that have been pivotal in m
 - ***Credential ID:*** 681e5f4e-06d0-4bc6-95fa-4eda9e4d0b74
 - ***Credential URL:*** [[Click here]](https://www.credly.com/badges/681e5f4e-06d0-4bc6-95fa-4eda9e4d0b74/public_url)
 
-    ![Certificate](/images/gsb-4.png)
+    ![Certificate: Mitigate Threats and Vulnerabilities with Security Command Center](/images/gsb-4.png)
 
 ---
 
-## What’s Next?
+## What's next
 
-I’m always on the lookout for the next challenge. Whether it's diving into new certifications, staying updated on the latest security trends, or exploring cutting-edge topics like AI in cyber security, I’m committed to continuously growing my skill set.
+I plan to keep adding certifications and to go deeper into areas such as security operations and AI in security.
 
-## Let’s Connect!
+## Get in touch
 
-If you're passionate about cyber security or just curious, let’s chat! I’m always open to discussing new ideas, sharing resources, or collaborating on projects. You can easily reach out to me via the links to my social media profiles and portfolio on the home page. Together, let’s keep the digital world safe and secure!
+If you want to discuss security work or collaborate on a project, reach me through the social links on the home page.

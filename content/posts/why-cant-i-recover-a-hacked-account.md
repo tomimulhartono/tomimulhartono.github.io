@@ -1,40 +1,13 @@
 ---
-title: "Why Can't I Recover an Account That's Been Hacked?"
+title: "Why a Hacked Account Is So Hard to Recover"
 date: 2025-01-31T00:00:00+00:00
-# weight: 1
-# aliases: ["/first"]
-categories: ["cybersecurity", "phising"]
-tags: ["cybersecurity", "phising"]
-author: "Tomi Mulhartono"
-# author: ["Me", "You"] # multiple authors
-showToc: true
-TocOpen: true
 draft: true
-hidemeta: false
-comments: false
-description: ""
-canonicalURL: "https://canonical.url/to/page"
-disableHLJS: true # to disable highlightjs
-disableShare: true
-disableHLJS: false
-hideSummary: false
-searchHidden: false
-ShowReadingTime: true
-ShowBreadCrumbs: true
-ShowPostNavLinks: true
-ShowWordCount: false
-ShowRssButtonInSectionTermList: true
-UseHugoToc: true
-cover:
-    image: "<image path/url>" # image path/url
-    alt: "<alt text>" # alt text
-    caption: "<text>" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: true # only hide on current single page
-# editPost:
-#     URL: "https://github.com/<path_to_repo>/content"
-#     Text: "Suggest Changes" # edit text
-#     appendFilePath: true # to append file path to Edit link
+description: "How phishing really takes over accounts, why security professionals usually cannot get them back, and what actually protects you."
+summary: "How phishing really takes over accounts, why security professionals usually cannot get them back, and what actually protects you."
+categories: ["Security"]
+tags: ["cybersecurity", "phishing"]
+showToc: true
+TocOpen: false
 ---
 
 Have you ever wondered why I, along with my friends (who are experts in cybersecurity), can't recover hacked accounts? Is it because our skills aren't as good as these hackers?
@@ -157,6 +130,6 @@ True, they have special access and privileges with social media platforms and la
 
 I hope after reading this, you understand the process better and can protect yourself from phishing attacks. Stay alert, and don't fall for these tricks.
 
-Thanks for reading – stay safe out there! ✌
+Thanks for reading – stay safe out there! ✌
 
 References: https://medium.com/@ronafebriana/kenapa-saya-tidak-bisa-mengembalikan-akun-yang-terkena-hack-c07b34963bb8
