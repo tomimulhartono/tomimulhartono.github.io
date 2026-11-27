@@ -86,16 +86,16 @@ buildExpired = false
     msapplication_TileColor = "#1d1e20"
 
   [params.label]
-    text = "Tomi Mulhartono"
+    text = "Home"
     icon = "/favicon.svg"
     iconHeight = 26
 
   [params.homeInfoParams]
-    Title = "Tomi Mulhartono"
+    Title = "Hi there 👋"
     Content = """
-Cybersecurity practitioner and web developer.
+Security Engineer | Blue Team | SOC Engineer | Threat Detection & Response
 
-I build information systems for government agencies and universities in Indonesia, and I write up the security work I do hands-on: alert automation, honeypots, WAF configuration, malware analysis, and penetration-testing labs.
+Welcome to my cybersecurity and programming portfolio! 💻🛡️ Explore how code protects our digital world, and join me in navigating technology's ever-changing landscape.
 """
 
   [[params.socialIcons]]
