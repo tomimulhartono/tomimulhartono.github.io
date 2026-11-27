@@ -1,0 +1,26 @@
+{{- /*
+  Markdown link render hook.
+  - Resolves internal page links to their permalinks.
+  - External links open in a new tab with rel="noopener noreferrer external",
+    so the opened page cannot reach window.opener and receives no referrer.
+*/ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $href := .Destination -}}
+{{- if and (not $u.IsAbs) $u.Path -}}
+  {{- with .PageInner.GetPage $u.Path -}}
+    {{- $href = .RelPermalink -}}
+    {{- with $u.Fragment }}{{ $href = printf "%s#%s" $href . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Only allow safe schemes (blocks javascript:, data:, vbscript: ...). */ -}}
+{{- if and $u.Scheme (not (in (slice "http" "https" "mailto") (lower $u.Scheme))) -}}
+  {{- warnf "render-link: blocked unsafe URL scheme %q in %s" $u.Scheme .Page.File.Path -}}
+  {{- $href = "#" -}}
+{{- end -}}
+<a href="{{ $href | safeURL }}"
+  {{- with .Title }} title="{{ . }}"{{ end -}}
+  {{- if and $u.IsAbs (in (slice "http" "https") $u.Scheme) }} target="_blank" rel="noopener noreferrer external"{{ end -}}
+>
+  {{- with .Text }}{{ . }}{{ end -}}
+</a>
+{{- /* chomp trailing newline */ -}}

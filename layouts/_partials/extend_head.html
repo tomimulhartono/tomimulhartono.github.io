@@ -1,0 +1,16 @@
+{{- /*
+  Security-related head tags.
+
+  GitHub Pages cannot send custom HTTP response headers, so the Content Security
+  Policy is delivered as a <meta> tag. Limits of that approach:
+    - frame-ancestors, report-uri and sandbox are ignored in <meta> CSP.
+    - The theme ships small inline scripts (theme toggle, menu, code copy), so
+      script-src keeps 'unsafe-inline'. Every external origin is still blocked:
+      no third-party scripts, images, frames, fonts or network requests.
+  Only emitted for production builds so the local dev server's live reload keeps working.
+*/ -}}
+{{- if hugo.IsProduction }}
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+{{- end }}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
