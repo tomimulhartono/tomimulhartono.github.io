@@ -95,8 +95,7 @@ buildExpired = false
     Content = '''
 Security Engineer | Blue Team | SOC Engineer | Threat Detection & Response
 
-Hi there 👋\
-Welcome to my cybersecurity and programming portfolio! 💻🛡️ Explore how code protects our digital world, and join me in navigating technology's ever-changing landscape.
+🛡️ Welcome to my cybersecurity portfolio. Here I share hands-on security work, from threat detection and alert automation to malware analysis, along with the web applications I've built.
 '''
 
   [[params.socialIcons]]
