@@ -1,0 +1,11 @@
+# Hugo build output and caches
+/public/
+/resources/_gen/
+/assets/jsconfig.json
+.hugo_build.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

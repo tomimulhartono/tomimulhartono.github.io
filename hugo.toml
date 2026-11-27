@@ -1,163 +1,178 @@
+# Site configuration — requires Hugo >= 0.158.0 (theme minimum).
+# Theme: PaperMod (git submodule in themes/PaperMod).
+
 baseURL = "https://tomimulhartono.github.io/"
+locale = "en-US"
 title = "Tomi Mulhartono"
-paginate = 9
 theme = "PaperMod"
+
 enableRobotsTXT = true
+disableHugoGeneratorInject = true
 buildDrafts = false
 buildFuture = false
 buildExpired = false
-googleAnalytics = "UA-123-45"
-pygmentsUseClasses = true
+
+[pagination]
+  pagerSize = 9
 
 [minify]
-disableXML = true
-minifyOutput = true
+  disableXML = true
+  minifyOutput = true
 
-[params]
-env = "production"
-title = "Tomi Mulhartono"
-description = "Unlock the secrets of cybersecurity and programming in my chill portfolio blog! Join me on a journey where coding prowess meets digital defense. From coding hacks to cybersecurity strategies, discover it all in a relaxed vibe that makes learning fun!"
-keywords = [
-    "Cybersecurity",
-    "Programming",
-    "Web Security",
-    "Ethical Hacking",
-    "Software Development",
-    "Coding Tips",
-    "Cyber Defense",
-    "Penetration Testing",
-    "Network Security",
-    "Programming Languages",
-    "Cyber Threats",
-    "Application Security",
-    "Cyber Awareness",
-    "Secure Coding",
-    "Cybersecurity Tools"
-]
-author = "Tomi Mulhartono"
-images = [ "<link or path of image for opengraph, twitter-cards>" ]
-DateFormat = "January 2, 2006"
-defaultTheme = "auto"
-disableThemeToggle = false
-ShowReadingTime = true
-ShowShareButtons = false
-ShowPostNavLinks = true
-ShowBreadCrumbs = true
-ShowCodeCopyButtons = false
-ShowWordCount = false
-ShowRssButtonInSectionTermList = false
-UseHugoToc = true
-disableSpecial1stPost = false
-disableScrollToTop = false
-comments = false
-hidemeta = false
-hideSummary = false
-showtoc = false
-tocopen = true
+[outputs]
+  # JSON powers the on-site search page.
+  home = ["HTML", "RSS", "JSON"]
 
-  [params.assets]
-  favicon = "<link / abs url>"
-  favicon16x16 = "<link / abs url>"
-  favicon32x32 = "<link / abs url>"
-  apple_touch_icon = "<link / abs url>"
-  safari_pinned_tab = "<link / abs url>"
-
-  [params.label]
-  text = "Home"
-  icon = "/apple-touch-icon.png"
-  iconHeight = 35
-
-  [params.profileMode]
-  enabled = false
-  title = "ExampleSite"
-  subtitle = "This is subtitle"
-  imageUrl = "<img location>"
-  imageWidth = 120
-  imageHeight = 120
-  imageTitle = "my image"
-
-    [[params.profileMode.buttons]]
-    name = "Posts"
-    url = "posts"
-
-    [[params.profileMode.buttons]]
-    name = "Tags"
-    url = "tags"
-
-  [params.homeInfoParams]
-  Title = "Hi there👋"
-  Content = "Welcome to my cybersecurity and programming portfolio blog! 💻🛡️ Explore how code safeguards our digital world. Join me in navigating technology’s ever-changing landscape!"
-
-  [[params.socialIcons]]
-  name = "LinkedIn"
-  url = "https://www.linkedin.com/in/tomimulhartono/"
-
-  [[params.socialIcons]]
-  name = "HackThebox"
-  url = "https://app.hackthebox.com/profile/1825248"
-
-  [[params.socialIcons]]
-  name = "GitHub"
-  url = "https://github.com/tomimulhartono"
-
-[params.analytics.google]
-SiteVerificationTag = "XYZabc"
-
-[params.analytics.bing]
-SiteVerificationTag = "XYZabc"
-
-[params.analytics.yandex]
-SiteVerificationTag = "XYZabc"
-
-  [params.cover]
-  hidden = true
-  hiddenInList = true
-  hiddenInSingle = true
-
-  [params.fuseOpts]
-  isCaseSensitive = false
-  shouldSort = true
-  location = 0
-  distance = 1_000
-  threshold = 0.4
-  minMatchCharLength = 0
-  limit = 10
-  keys = [ "title", "permalink", "summary", "content" ]
-
-  [outputs]
-  home = [ "HTML", "RSS", "JSON" ]
-
-[[menu.main]]
-identifier = "categories"
-name = "Categories"
-url = "/categories/"
-weight = 20
-
-[[menu.main]]
-identifier = "tags"
-name = "Tags"
-url = "/tags/"
-weight = 30
-
-[[menu.main]]
-identifier = "search"
-name = "Search"
-url = "/search/"
-weight = 10
-
-[markup.highlight]
-noClasses = false
-
-[[module.mounts]]
-source = 'static'
-target = 'static'
-
-[[module.mounts]]
-source = 'images'
-target = 'static/images'
+[taxonomies]
+  category = "categories"
+  tag = "tags"
 
 [markup]
+  [markup.goldmark.renderer]
+    # Raw HTML in Markdown stays disabled (XSS hardening).
+    unsafe = false
+  [markup.highlight]
+    noClasses = false
   [markup.tableOfContents]
-    endLevel = 10
-    ordered = false
     startLevel = 2
+    endLevel = 4
+    ordered = false
+
+[params]
+  env = "production"
+  title = "Tomi Mulhartono"
+  description = "Tomi Mulhartono builds web applications for public-sector and higher-education organizations in Indonesia, and documents hands-on security work: monitoring, honeypots, WAF, malware analysis, and penetration testing."
+  keywords = [
+    "Tomi Mulhartono",
+    "cybersecurity",
+    "security operations",
+    "penetration testing",
+    "malware analysis",
+    "web development",
+    "PHP",
+    "CodeIgniter",
+  ]
+  author = "Tomi Mulhartono"
+  mainSections = ["posts"]
+  DateFormat = "2 January 2006"
+
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  disableScrollToTop = false
+  disableSpecial1stPost = false
+
+  ShowReadingTime = true
+  ShowWordCount = false
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = false
+  UseHugoToc = true
+  showtoc = true
+  tocopen = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+
+  [params.assets]
+    favicon = "/favicon.svg"
+    favicon16x16 = "/favicon-16x16.png"
+    favicon32x32 = "/favicon-32x32.png"
+    apple_touch_icon = "/apple-touch-icon.png"
+    safari_pinned_tab = "/favicon.svg"
+    theme_color = "#1d1e20"
+    msapplication_TileColor = "#1d1e20"
+
+  [params.label]
+    text = "Tomi Mulhartono"
+    icon = "/favicon.svg"
+    iconHeight = 26
+
+  [params.homeInfoParams]
+    Title = "Tomi Mulhartono"
+    Content = """
+Cybersecurity practitioner and web developer.
+
+I build information systems for government agencies and universities in Indonesia, and I write up the security work I do hands-on: alert automation, honeypots, WAF configuration, malware analysis, and penetration-testing labs.
+"""
+
+  [[params.socialIcons]]
+    name = "LinkedIn"
+    title = "LinkedIn"
+    url = "https://www.linkedin.com/in/tomimulhartono/"
+
+  [[params.socialIcons]]
+    name = "GitHub"
+    title = "GitHub"
+    url = "https://github.com/tomimulhartono"
+
+  [[params.socialIcons]]
+    name = "HackTheBox"
+    title = "Hack The Box"
+    url = "https://app.hackthebox.com/profile/1825248"
+
+  [[params.socialIcons]]
+    name = "RSS"
+    title = "RSS feed"
+    url = "/index.xml"
+
+  [params.cover]
+    hidden = true
+    hiddenInList = true
+    hiddenInSingle = true
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    limit = 10
+    keys = ["title", "permalink", "summary", "content"]
+
+[[menu.main]]
+  identifier = "/categories/projects"
+  name = "Projects"
+  url = "/categories/projects/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "/categories/security"
+  name = "Security"
+  url = "/categories/security/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "/categories/certifications"
+  name = "Certifications"
+  url = "/categories/certifications/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "/archives"
+  name = "Archive"
+  url = "/archives/"
+  weight = 40
+
+[[menu.main]]
+  identifier = "/search"
+  name = "Search"
+  url = "/search/"
+  weight = 50
+
+[privacy]
+  [privacy.disqus]
+    disable = true
+  [privacy.googleAnalytics]
+    disable = true
+  [privacy.instagram]
+    disable = true
+  [privacy.x]
+    disable = true
+  [privacy.vimeo]
+    disable = true
+  [privacy.youtube]
+    privacyEnhanced = true
