@@ -91,9 +91,11 @@ buildExpired = false
     iconHeight = 26
 
   [params.homeInfoParams]
-    Title = "Hi there 👋"
+    Title = "Tomi Mulhartono"
     Content = """
 Security Engineer | Blue Team | SOC Engineer | Threat Detection & Response
+
+Hi there 👋
 
 Welcome to my cybersecurity and programming portfolio! 💻🛡️ Explore how code protects our digital world, and join me in navigating technology's ever-changing landscape.
 """

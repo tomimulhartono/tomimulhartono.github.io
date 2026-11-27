@@ -39,6 +39,14 @@
     margin-top: 0.6rem;
 }
 
+/* Greeting line between the role tagline and the welcome text. */
+.home-info .entry-content p:nth-child(2) {
+    margin-top: 1.25rem;
+    color: var(--primary);
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
 .home-info .social-icons {
     margin-top: 1.25rem;
 }
