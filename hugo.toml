@@ -92,11 +92,7 @@ buildExpired = false
 
   [params.homeInfoParams]
     Title = "Tomi Mulhartono"
-    Content = '''
-Security Engineer | Blue Team | SOC Engineer | Threat Detection & Response
-
-🛡️ Welcome to my cybersecurity portfolio. Here I share hands-on security work, from threat detection and alert automation to malware analysis, along with the web applications I've built.
-'''
+    Content = "Security Engineer | Blue Team | SOC Engineer | Threat Detection & Response"
 
   [[params.socialIcons]]
     name = "LinkedIn"
